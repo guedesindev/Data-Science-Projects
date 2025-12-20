@@ -1,0 +1,3 @@
+[submodule "etl-python"]
+	path = etl-python
+	url = https://github.com/guedesindev/etl-python.git
